@@ -150,7 +150,7 @@ function VagaDetalhePanel({ vaga }) {
           </span>
         </div>
 
-        <a href="https://rhevolutec.base44.app/InscricaoCandidato" className="btn-candidatar-main">
+        <a href="https://rh.evolutec.org/candidatura" className="btn-candidatar-main">
           Candidatar-me a esta vaga
         </a>
       </div>
@@ -225,7 +225,7 @@ function VagaDetalhePanel({ vaga }) {
             <p className="vd-cta-label">Gostou dessa oportunidade?</p>
             <p className="vd-cta-sub">Envie sua candidatura agora mesmo.</p>
           </div>
-          <a href="https://rhevolutec.base44.app/InscricaoCandidato" className="btn-candidatar-main btn-candidatar-main--sm">
+          <a href="https://rh.evolutec.org/candidatura" className="btn-candidatar-main btn-candidatar-main--sm">
             Candidatar-me
           </a>
         </div>
@@ -352,7 +352,7 @@ function TrabalheConosco() {
           {/* Currículo espontâneo */}
           <div className="tc-espontaneo">
             <p>Não encontrou a vaga ideal?</p>
-            <a href="https://rhevolutec.base44.app/InscricaoCandidato" className="btn-espontaneo">
+            <a href="https://rh.evolutec.org/candidatura" className="btn-espontaneo">
               Enviar currículo espontâneo
             </a>
           </div>
